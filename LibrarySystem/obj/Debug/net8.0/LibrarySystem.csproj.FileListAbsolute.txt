@@ -1,0 +1,14 @@
+C:\Mohamad\LibrarySystem\LibrarySystem\bin\Debug\net8.0\LibrarySystem.exe
+C:\Mohamad\LibrarySystem\LibrarySystem\bin\Debug\net8.0\LibrarySystem.deps.json
+C:\Mohamad\LibrarySystem\LibrarySystem\bin\Debug\net8.0\LibrarySystem.runtimeconfig.json
+C:\Mohamad\LibrarySystem\LibrarySystem\bin\Debug\net8.0\LibrarySystem.dll
+C:\Mohamad\LibrarySystem\LibrarySystem\bin\Debug\net8.0\LibrarySystem.pdb
+C:\Mohamad\LibrarySystem\LibrarySystem\obj\Debug\net8.0\LibrarySystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Mohamad\LibrarySystem\LibrarySystem\obj\Debug\net8.0\LibrarySystem.AssemblyInfoInputs.cache
+C:\Mohamad\LibrarySystem\LibrarySystem\obj\Debug\net8.0\LibrarySystem.AssemblyInfo.cs
+C:\Mohamad\LibrarySystem\LibrarySystem\obj\Debug\net8.0\LibrarySystem.csproj.CoreCompileInputs.cache
+C:\Mohamad\LibrarySystem\LibrarySystem\obj\Debug\net8.0\LibrarySystem.dll
+C:\Mohamad\LibrarySystem\LibrarySystem\obj\Debug\net8.0\refint\LibrarySystem.dll
+C:\Mohamad\LibrarySystem\LibrarySystem\obj\Debug\net8.0\LibrarySystem.pdb
+C:\Mohamad\LibrarySystem\LibrarySystem\obj\Debug\net8.0\LibrarySystem.genruntimeconfig.cache
+C:\Mohamad\LibrarySystem\LibrarySystem\obj\Debug\net8.0\ref\LibrarySystem.dll
